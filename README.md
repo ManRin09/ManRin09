@@ -32,10 +32,10 @@
   </a>
 </p>
 
-#### **Frontend**
+#### **Frontend & Mobile**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=angular,react,android studio,ts,js,kotlin,html,css,tailwind,bootstrap" alt="Frontend Technologies" />
+    <img src="https://skillicons.dev/icons?i=angular,react,kotlin,androidstudio,ts,js,html,css,tailwind,bootstrap" alt="Frontend and Mobile Technologies" />
   </a>
 </p>
 
