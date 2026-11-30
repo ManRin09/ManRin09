@@ -42,10 +42,9 @@
 #### **DevOps, Tools & Environments**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,git,github,linux,ubuntu,nginx,postman,swagger,azure,neon" alt="Tools & Environments" />
+    <img src="https://skillicons.dev/icons?i=docker,git,github,linux,ubuntu,nginx,postman,azure" alt="Tools & Environments" />
   </a>
 </p>
-
 ---
 
 ### 🚀 Featured Projects
