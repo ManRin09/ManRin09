@@ -45,6 +45,13 @@
     <img src="https://skillicons.dev/icons?i=docker,git,github,linux,ubuntu,nginx,postman,azure,supabase" alt="Tools & Environments" />
   </a>
 </p>
+
+#### **IDEs & Tools**
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=vscode,visualstudio,vite,rider,webstorm" alt="IDEs & Tools" />
+  </a>
+</p>
 ---
 
 ### 🚀 Featured Projects
