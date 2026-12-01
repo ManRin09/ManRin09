@@ -16,7 +16,7 @@
 - 📍 Based in **Barranquilla, Colombia**.
 - 💼 Currently working as a **Junior Software Developer** at **Riwi**.
 - 🎓 Studying **Software Analysis and Development (ADSO)** at **SENA**.
-- 🧠 Deeply focused on **Backend Development**, designing scalable APIs with **Clean Architecture**, **N-Tier design**, and relational/non-relational databases.
+- 🧠 Deeply focused on **Backend Development**, designing scalable APIs with **Clean and hexagonal Architecture**, **N-Tier design**, and relational/non-relational databases.
 - 🌐 Building modern frontends with **Angular**, **React**, and **Tailwind CSS**.
 - 🚀 Exploring DevOps workflows: **Docker**, **Nginx**, and **Linux environments**.
 - 💬 Learning and practicing technical English (**B1-B2 level**).
