@@ -49,7 +49,7 @@
 #### **IDEs & Tools**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,visualstudio,vite,rider,webstorm" alt="IDEs & Tools" />
+    <img src="https://skillicons.dev/icons?i=vscode,visualstudio,vite,rider,webstorm,intellij" alt="IDEs & Tools" />
   </a>
 </p>
 ---
