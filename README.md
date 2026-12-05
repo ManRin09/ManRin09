@@ -25,10 +25,18 @@
 
 ### 🛠️ Tech Stack & Tools
 
-#### **Backend & Databases**
+#### **Databases**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,nodejs,express,nestjs,postgres,mysql,mongodb,sqlite" alt="Backend Technologies" />
+    <img src="postgres,mysql,mongodb,sqlite" alt="Backend Technologies" />
+  </a>
+</p>
+
+
+#### **Backend**
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,nodejs,express,nestjs," alt="Backend Technologies" />
   </a>
 </p>
 
