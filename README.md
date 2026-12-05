@@ -28,7 +28,7 @@
 #### **Databases**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="postgres,mysql,mongodb,sqlite" alt="Backend Technologies" />
+    <img src="postgres,mysql,mongodb,sqlite" alt="Databases" />
   </a>
 </p>
 
