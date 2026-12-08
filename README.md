@@ -35,7 +35,7 @@
 #### **Backend**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,nodejs,express,nestjs" alt="Backend Technologies" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,nodejs,express,nestjs,php,laravel" alt="Backend Technologies" />
   </a>
 </p>
 
