@@ -1,20 +1,11 @@
 <div align="center">
-  <h1>Manuel Rincón</h1>
-  <p>
-    <strong>Software Developer · Backend Specialist (.NET & Node.js / NestJS) · Clean & Hexagonal Architecture</strong>
-  </p>
+  <h1>Hi there, I'm Manuel Rincón 👋</h1>
+  <p><strong>Software Developer | Backend Specialist (.NET & Node.js/NestJS) | Clean Architecture Enthusiast</strong></p>
 
   <p>
-    <a href="https://linkedin.com/in/manuel-rincon-86a0a2406">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://manrin09.github.io">
-      <img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="mailto:mandarin030290@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=ManRin09&label=VIEWS&color=0e7490&style=for-the-badge" alt="Profile Views" />
+    <a href="https://linkedin.com/in/manuel-rincon-86a0a2406"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="mailto:mandarin030290@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+    <a href="https://manrin09.github.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/></a>
   </p>
 </div>
 
@@ -22,32 +13,73 @@
 
 ### 👨‍💻 About Me
 
-- 📍 Based in **Barranquilla, Colombia**
-- 💼 **Junior Software Developer** at **Riwi**
-- 🎓 Studying **Software Analysis and Development (ADSO)** at **SENA**
-- 🧠 Focused on **Backend Architecture** (**Clean**, **Hexagonal**, and **N-Tier**), designing scalable REST APIs and data models
-- 🌐 Building full-stack interfaces with **Angular**, **React**, and **Tailwind CSS**
-- 🐳 Deploying and managing services with **Docker**, **Nginx**, and **Linux (Ubuntu)**
-- 💬 Technical & conversational English (**B1–B2**)
+- 📍 Based in **Barranquilla, Colombia**.
+- 💼 **Junior Software Developer** at **Riwi** with **1+ year of experience** in software development.
+- 🎓 Studying **Software Analysis and Development (ADSO)** at **SENA**.
+- 🧠 Deeply focused on **Backend Development**, designing scalable APIs with **Clean and Hexagonal Architecture**, **N-Tier design**, and relational/non-relational databases.
+- 🌐 Building modern frontends with **Angular**, **React**, and **Tailwind CSS**.
+- 🚀 Exploring DevOps workflows: **Docker**, **Nginx**, and **Linux environments**.
+- 💬 Learning and practicing technical English (**B1-B2 level**).
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
-| Category | Technologies |
-| :--- | :--- |
-| **Backend** | <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,nestjs,express,ts,js,php,laravel&theme=dark" alt="Backend" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,supabase&theme=dark" alt="Databases" /> |
-| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=angular,react,kotlin,androidstudio,html,css,tailwind,bootstrap&theme=dark" alt="Frontend & Mobile" /> |
-| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=docker,nginx,linux,ubuntu,git,github,azure,postman,npm&theme=dark" alt="DevOps & Cloud" /> |
-| **IDEs & Tools** | <img src="https://skillicons.dev/icons?i=rider,webstorm,intellij,visualstudio,vscode,vite&theme=dark" alt="IDEs & Tools" /> |
+#### **Databases**
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite" alt="Databases" />
+  </a>
+</p>
 
+#### **Backend**
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,nodejs,express,nestjs,php,laravel" alt="Backend Technologies" />
+  </a>
+</p>
+
+#### **Frontend & Mobile**
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=angular,react,kotlin,androidstudio,ts,js,html,css,tailwind,bootstrap" alt="Frontend and Mobile Technologies" />
+  </a>
+</p>
+
+#### **DevOps, Tools & Environments**
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=docker,git,github,linux,ubuntu,nginx,postman,azure,supabase,npm" alt="Tools & Environments" />
+  </a>
+</p>
+
+#### **IDEs & Tools**
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=vscode,visualstudio,vite,rider,webstorm,intellij" alt="IDEs & Tools" />
+  </a>
+</p>
 ---
 
 ### 🚀 Featured Projects
 
 | Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[El Sótano del PC](https://github.com/ManRin09)** | Gaming & PC utilities catalog with **RBAC**, **JWT authentication**, and automated **OTP recovery**. | ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
-| **[Firmeza](https://github.com/ManRin09/ManRin09-Firmeza-Angular)** | Hardware store administration and e-commerce system built with layered **Clean Architecture**. | ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
-| **[FieldTasker](https://github.com/ManRin09)** | Field service management platform supporting dynamic technical forms via **PostgreSQL JSONB**. | ![.NET 10](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Angular](
+|---|---|---|
+| **[El Sótano del PC](https://github.com/ManRin09)** | Gaming community catalog (Games, Mods, Tools) with RBAC, JWT auth, and automated OTP recovery. | `NestJS` `PostgreSQL` `TypeORM` `Docker` |
+| **[Firmeza](https://github.com/ManRin09/ManRin09-Firmeza-Angular)** | Hardware store administration and e-commerce system built with layered clean architecture. | `ASP.NET Core` `Angular` `PostgreSQL` |
+| **[FieldTasker](https://github.com/ManRin09)** | Field service management platform supporting dynamic technical forms via PostgreSQL JSONB. | `.NET 10` `Angular` `PostgreSQL` |
+
+---
+
+### 📊 GitHub Activity & Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ManRin09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Manuel's GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManRin09&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=ManRin09&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+Hazle otro diseño mejor, a ver como queda
