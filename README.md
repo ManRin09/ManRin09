@@ -1,63 +1,45 @@
+<!-- BANNER ANIMADO SUPERIOR -->
 <div align="center">
-
-  # Manuel Rincón
-  **Backend Software Developer · .NET & Node.js / NestJS · Clean & Hexagonal Architecture**
-
-  Barranquilla, Colombia · Open to Backend & Full-Stack Roles
-
-  <br />
-
-  [LinkedIn](https://linkedin.com/in/manuel-rincon-86a0a2406) · [Portfolio](https://manrin09.github.io) · [Email](mailto:mandarin030290@gmail.com)
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=200&section=header&text=Manuel%20Rinc%C3%B3n&fontSize=52&fontColor=38bdf8&fontAlignY=38&desc=Backend%20Developer%20%7C%20.NET%20%26%20Node.js%2FNestJS%20%7C%20Clean%20Architecture&descAlignY=60&descSize=18&descColor=e2e8f0" width="100%" />
 </div>
 
----
-
-## About
-
-I build structured backends, APIs, and full-stack applications with emphasis on **Clean Architecture**, **Hexagonal Architecture**, and **N-Tier design**.
-
-* **Role:** Junior Software Developer at **Riwi**
-* **Education:** *Tecnólogo en Análisis y Desarrollo de Software (ADSO)* at **SENA**
-* **Core Focus:** REST APIs, relational & document databases, role/auth flows, and maintainable domain boundaries
-* **Infrastructure & Workflow:** **Docker**, **Nginx**, **Linux** (`Ubuntu`), **Git / GitHub**, and technical English (**B1–B2**)
-
----
-
-## Tech Stack
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Backend & Languages** | `C#` `ASP.NET Core` `.NET` `Node.js` `Express` `NestJS` `TypeScript` `JavaScript` `PHP` `Laravel` |
-| **Databases** | `PostgreSQL` `MySQL` `MongoDB` `SQLite` |
-| **Frontend & Mobile** | `Angular` `React` `Kotlin` `Android Studio` `HTML5` `CSS3` `Tailwind CSS` `Bootstrap` |
-| **DevOps & Tooling** | `Docker` `Nginx` `Linux` `Ubuntu` `Git` `GitHub` `Postman` `Supabase` `Azure` `npm` |
-| **IDEs & Editors** | `Rider` `WebStorm` `IntelliJ IDEA` `Visual Studio` `VS Code` `Vite` |
-
----
-
-## Featured Projects
-
-* **[El Sótano del PC](https://github.com/ManRin09)** — Catalog platform for games, mods, and PC utilities with RBAC, JWT authentication, and OTP recovery.  
-  `NestJS` · `PostgreSQL` · `TypeORM` · `Docker`
-
-* **[Firmeza](https://github.com/ManRin09/ManRin09-Firmeza-Angular)** — Commercial and inventory management system built with layered Clean Architecture.  
-  `ASP.NET Core` · `Angular` · `PostgreSQL`
-
-* **[FieldTasker](https://github.com/ManRin09)** — Field operations and technical service management platform with dynamic JSONB forms.  
-  `.NET 10` · `Angular` · `PostgreSQL`
-
----
-
-## GitHub Metrics
-
+<!-- TYPING ANIMATION -->
 <div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=ManRin09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="ManRin09 GitHub Stats" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManRin09&layout=compact&theme=tokyonight&hide_border=true" alt="ManRin09 Top Languages" height="160" />
-
-  <br />
-
-  <img src="https://streak-stats.demolab.com?user=ManRin09&theme=tokyonight&hide_border=true" alt="ManRin09 Contribution Streak" />
-
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Scalable+APIs+with+.NET+%26+NestJS;Clean+%26+Hexagonal+Architecture+Enthusiast;PostgreSQL+%7C+Docker+%7C+Linux+Environments;Full-Stack+Capabilities+with+Angular+%26+React" alt="Typing SVG" />
+  </a>
 </div>
+
+<!-- BADGES DE CONTACTO -->
+<div align="center">
+  <a href="https://linkedin.com/in/manuel-rincon-86a0a2406">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://manrin09.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+  </a>
+  <a href="mailto:mandarin030290@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=ManRin09&label=PROFILE%20VIEWS&color=0284c7&style=for-the-badge" alt="Profile Views" />
+</div>
+
+<br />
+
+---
+
+### 👨‍💻 About Me
+
+```yaml
+name: Manuel David Rincón Clavijo
+location: Barranquilla, Colombia 🇨🇴
+role: Junior Software Developer @ Riwi
+education: Software Analysis & Development (ADSO) @ SENA
+focus:
+  - Backend Architecture (Clean, Hexagonal & N-Tier)
+  - RESTful APIs & Microservices (.NET / C# & Node.js / NestJS)
+  - Relational & NoSQL Databases (PostgreSQL, MySQL, MongoDB)
+  - Containerization & Linux Servers (Docker, Nginx, Ubuntu)
+languages:
+  - Spanish (Native)
+  - English (B1–B2 Technical & Conversational)
