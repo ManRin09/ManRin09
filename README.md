@@ -1,89 +1,63 @@
 <div align="center">
-  <h1>Hi there, I'm Manuel Rincón 👋</h1>
-  <p><strong>Software Developer | Backend Specialist (.NET & Node.js/NestJS) | Clean Architecture Enthusiast</strong></p>
 
-  <p>
-    <a href="https://linkedin.com/in/manuel-rincon-86a0a2406"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="mailto:mandarin030290@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-    <a href="https://manrin09.github.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/></a>
-  </p>
+  # Manuel Rincón
+  **Backend Software Developer · .NET & Node.js / NestJS · Clean & Hexagonal Architecture**
+
+  Barranquilla, Colombia · Open to Backend & Full-Stack Roles
+
+  <br />
+
+  [LinkedIn](https://linkedin.com/in/manuel-rincon-86a0a2406) · [Portfolio](https://manrin09.github.io) · [Email](mailto:mandarin030290@gmail.com)
+
 </div>
 
 ---
 
-### 👨‍💻 About Me
+## About
 
-- 📍 Based in **Barranquilla, Colombia**.
-- 💼 **Junior Software Developer** at **Riwi** with **1+ year of experience** in software development.
-- 🎓 Studying **Software Analysis and Development (ADSO)** at **SENA**.
-- 🧠 Deeply focused on **Backend Development**, designing scalable APIs with **Clean and Hexagonal Architecture**, **N-Tier design**, and relational/non-relational databases.
-- 🌐 Building modern frontends with **Angular**, **React**, and **Tailwind CSS**.
-- 🚀 Exploring DevOps workflows: **Docker**, **Nginx**, and **Linux environments**.
-- 💬 Learning and practicing technical English (**B1-B2 level**).
+I build structured backends, APIs, and full-stack applications with emphasis on **Clean Architecture**, **Hexagonal Architecture**, and **N-Tier design**.
 
----
-
-### 🛠️ Tech Stack & Tools
-
-#### **Databases**
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite" alt="Databases" />
-  </a>
-</p>
-
-#### **Backend**
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,nodejs,express,nestjs,php,laravel" alt="Backend Technologies" />
-  </a>
-</p>
-
-#### **Frontend & Mobile**
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=angular,react,kotlin,androidstudio,ts,js,html,css,tailwind,bootstrap" alt="Frontend and Mobile Technologies" />
-  </a>
-</p>
-
-#### **DevOps, Tools & Environments**
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,git,github,linux,ubuntu,nginx,postman,azure,supabase,npm" alt="Tools & Environments" />
-  </a>
-</p>
-
-#### **IDEs & Tools**
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,visualstudio,vite,rider,webstorm,intellij" alt="IDEs & Tools" />
-  </a>
-</p>
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| **[El Sótano del PC](https://github.com/ManRin09)** | Gaming community catalog (Games, Mods, Tools) with RBAC, JWT auth, and automated OTP recovery. | `NestJS` `PostgreSQL` `TypeORM` `Docker` |
-| **[Firmeza](https://github.com/ManRin09/ManRin09-Firmeza-Angular)** | Hardware store administration and e-commerce system built with layered clean architecture. | `ASP.NET Core` `Angular` `PostgreSQL` |
-| **[FieldTasker](https://github.com/ManRin09)** | Field service management platform supporting dynamic technical forms via PostgreSQL JSONB. | `.NET 10` `Angular` `PostgreSQL` |
+* **Role:** Junior Software Developer at **Riwi**
+* **Education:** *Tecnólogo en Análisis y Desarrollo de Software (ADSO)* at **SENA**
+* **Core Focus:** REST APIs, relational & document databases, role/auth flows, and maintainable domain boundaries
+* **Infrastructure & Workflow:** **Docker**, **Nginx**, **Linux** (`Ubuntu`), **Git / GitHub**, and technical English (**B1–B2**)
 
 ---
 
-### 📊 GitHub Activity & Stats
+## Tech Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Backend & Languages** | `C#` `ASP.NET Core` `.NET` `Node.js` `Express` `NestJS` `TypeScript` `JavaScript` `PHP` `Laravel` |
+| **Databases** | `PostgreSQL` `MySQL` `MongoDB` `SQLite` |
+| **Frontend & Mobile** | `Angular` `React` `Kotlin` `Android Studio` `HTML5` `CSS3` `Tailwind CSS` `Bootstrap` |
+| **DevOps & Tooling** | `Docker` `Nginx` `Linux` `Ubuntu` `Git` `GitHub` `Postman` `Supabase` `Azure` `npm` |
+| **IDEs & Editors** | `Rider` `WebStorm` `IntelliJ IDEA` `Visual Studio` `VS Code` `Vite` |
+
+---
+
+## Featured Projects
+
+* **[El Sótano del PC](https://github.com/ManRin09)** — Catalog platform for games, mods, and PC utilities with RBAC, JWT authentication, and OTP recovery.  
+  `NestJS` · `PostgreSQL` · `TypeORM` · `Docker`
+
+* **[Firmeza](https://github.com/ManRin09/ManRin09-Firmeza-Angular)** — Commercial and inventory management system built with layered Clean Architecture.  
+  `ASP.NET Core` · `Angular` · `PostgreSQL`
+
+* **[FieldTasker](https://github.com/ManRin09)** — Field operations and technical service management platform with dynamic JSONB forms.  
+  `.NET 10` · `Angular` · `PostgreSQL`
+
+---
+
+## GitHub Metrics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ManRin09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Manuel's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManRin09&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=ManRin09&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+  <img src="https://github-readme-stats.vercel.app/api?username=ManRin09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="ManRin09 GitHub Stats" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManRin09&layout=compact&theme=tokyonight&hide_border=true" alt="ManRin09 Top Languages" height="160" />
 
----
+  <br />
 
-<div align="center">
-  <sub>⚡ <i>"Talk is cheap. Show me the code." — Linus Torvalds</i></sub>
+  <img src="https://streak-stats.demolab.com?user=ManRin09&theme=tokyonight&hide_border=true" alt="ManRin09 Contribution Streak" />
+
 </div>
