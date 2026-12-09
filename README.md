@@ -82,4 +82,4 @@
   <img src="https://streak-stats.demolab.com?user=ManRin09&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
-Hazle otro diseño mejor, a ver como queda
+
