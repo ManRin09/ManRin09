@@ -35,14 +35,14 @@
 #### **Backend**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,nodejs,express,nestjs,php,laravel" alt="Backend Technologies" />
+    <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,nestjs" alt="Backend Technologies" />
   </a>
 </p>
 
 #### **Frontend & Mobile**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=angular,react,kotlin,androidstudio,ts,js,html,css,tailwind,bootstrap" alt="Frontend and Mobile Technologies" />
+    <img src="https://skillicons.dev/icons?i=angular,react,kotlin,androidstudio,tailwind,bootstrap" alt="Frontend and Mobile Technologies" />
   </a>
 </p>
 
