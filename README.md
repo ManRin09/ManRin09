@@ -42,7 +42,7 @@
 #### **Frontend & Mobile**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=angular,react,kotlin,androidstudio,tailwind,bootstrap" alt="Frontend and Mobile Technologies" />
+    <img src="https://skillicons.dev/icons?i=angular,react,dart,flutter,kotlin,androidstudio,tailwind,bootstrap" alt="Frontend and Mobile Technologies" />
   </a>
 </p>
 
